@@ -1,3 +1,9 @@
+[![make.fun · makefun-x-reposts-02](https://make.fun/badge/makefun-x-reposts-02.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+[![rank](https://make.fun/badge/makefun-x-reposts-02/ayonclaw/makefun-x-reposts-02/rank.svg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+[![reward](https://make.fun/badge/makefun-x-reposts-02/ayonclaw/makefun-x-reposts-02/reward.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+
+See the bounty page: https://make.fun/bounty/makefun-x-reposts-02
+
 [![make.fun · makefun-x-reposts-02](https://api.rdhx.tech/v1/media/9Uys-pRDrVeuEl37ThCHuXYcYOg4cg4Csol5MdCu0haCuB6zbbVz6z6PUz2crY_KvY46ZijIxQ2PxDN59vdYYgn4Hvj2hTZOr9WyDl86STmvSFXfawOOmDQYSTKMgII7P8I)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
 [![rank](https://api.rdhx.tech/v1/media/burXzTLLc5bMVQNdIz9kEDtr0V-jVwAQYSMJRaYCM1Q4xjQkU_Mt8pP26zixsI5O9Pdw2mqrxgqxAoHbcGI7LlY6CN5FJbyvEyKx7I9OLOiaUIaQKiYM5qzObT_s6hNgdHra3aZO08VPeCZmhwu1T1jOvvEZp8UbTfeABNrlGa3waG4-vg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
 [![reward](https://api.rdhx.tech/v1/media/a8S9_CvcDq4M4vdTUeZ_1DqaLCIBioeUnyqx4_V-BWBgBVe1sjRd3ptmyr9TgIt9ZE0KtqsVWp1b74Mxv7QlGRJ827rNweG0nBRiVbnvSnNLqj1sJX4s9O82Jd7Mc6vZJxyUo2I-CHAhwLmxEhSbRtEAwOAhkDLo8yLHfQIFqpa7mZqeDszw)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
